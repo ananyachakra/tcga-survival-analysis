@@ -1,0 +1,30 @@
+# Data files (too large for GitHub)
+data/raw/*.gz
+data/raw/*.bam
+data/raw/*.fastq
+data/processed/*.rds
+data/processed/*.csv
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+*.egg-info/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+data/processed/*.csv
+data/processed/*.rds
+data/raw/
+results/figures/
+results/tables/*.csv
