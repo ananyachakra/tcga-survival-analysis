@@ -163,7 +163,7 @@ python scripts/04_ml/classifier.py
 
 ## About
 
-Built by **[Your Name]** — Computational Biology B.S., University of Pittsburgh (2026).
+Built by Ananya Chakravarthi — Computational Biology B.S., University of Pittsburgh (2026).
 
 Interests: clinical bioinformatics, genomic medicine, and the application of machine learning to patient outcome prediction.
 
