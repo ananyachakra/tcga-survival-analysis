@@ -23,7 +23,7 @@ This work reflects a core challenge in precision oncology: translating molecular
 
 ## Motivation
 
-As a Computational Biology graduate with a background in genomics and clinical data, I built this project to demonstrate end-to-end bioinformatics analysis on real patient data — from raw count matrices through statistical modeling to interpretable clinical findings. The broader goal is understanding how computational tools can reduce the gap between genomic research and bedside medicine.
+As a Computational Biology graduate with a background in genomics and clinical data, I built this project to demonstrate end-to-end bioinformatics analysis on real patient data... from raw count matrices through statistical modeling to interpretable clinical findings. The broader goal is understanding how computational tools can reduce the gap between genomic research and bedside medicine.
 
 ---
 
@@ -96,8 +96,6 @@ Top prognostic genes identified. Samples split into high/low expression groups b
 Feature selection via variance threshold + DEG overlap. Logistic Regression and Random Forest classifiers trained on normalized expression of top 50 genes to predict 2-year survival. 5-fold cross-validation used to evaluate performance (AUC, precision, recall).
 
 ---
-
-## Key Results
 ## Key Results
 
 ### Differential Expression
@@ -169,7 +167,7 @@ Built by **[Your Name]** — Computational Biology B.S., University of Pittsburg
 
 Interests: clinical bioinformatics, genomic medicine, and the application of machine learning to patient outcome prediction.
 
-📧 [your.email@email.com] | 🔗 [LinkedIn] | 🐙 [GitHub profile]
+📧 Reach out! : anc347@pitt.edu | 🐙 GitHub: ananyachakra & an61ch34
 
 ---
 
